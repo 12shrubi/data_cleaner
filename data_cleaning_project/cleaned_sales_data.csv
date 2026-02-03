@@ -1,0 +1,7 @@
+order_id,customer_name,email,amount,order_date,city
+101,Rahul,rahul@gmail.com,2500.0,2024-01-10,Delhi
+102,Amit,not_provided,3000.0,,Delhi
+103,Sneha,sneha@gmail.com,3250.0,,Delhi
+104,Priya,not_provided,4000.0,,Mumbai
+105,Ankit,ankit@gmail.com,3500.0,2024-01-16,Mumbai
+106,Riya,not_provided,3250.0,,Mumbai
